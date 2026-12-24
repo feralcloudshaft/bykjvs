@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+packages:
+  - apps/*
+allowBuilds:
+  "@imlunahey/components@https://codeload.github.com/ImLunaHey/components/tar.gz/4c0f7b8873b8612e8fc37f995cf49066366fbd57#path:/packages/components": true
+  esbuild: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - miniflare@5.20261110.2-beta
+  - wrangler@4.161.0
+patchedDependencies:
+  zod@4.6.7: patches/zod@4.6.7.patch

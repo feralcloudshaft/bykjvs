@@ -1,0 +1,18 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/target/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.local/
+.runtime/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+
+/.wrangler/
+
+.turbo/
